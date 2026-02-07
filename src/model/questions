@@ -1,0 +1,5 @@
+An abstract class Episode representing a generic podcast episode. -> is it generic or in general?
+creating UML diagram
+add more methods to publishable
+add comments
+Implement default versions of schedule, publish, and canPublish, but you can adjust behavior later

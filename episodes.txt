@@ -1,0 +1,2 @@
+Bonus|Bonus|Hello|30|SCHEDULED|2025-12-03T22:30
+Bonus|Bonus|Hello1|30|PUBLISHED|null

@@ -1,0 +1,3 @@
+Regular|REG-001|First Episode|30|SCHEDULED|2025-01-01T10:00
+Bonus|BON-004|Behind the Scenes|12|DRAFT|null
+Regular|REG-002|Second Episode|25|PUBLISHED|2024-12-10T14:00
